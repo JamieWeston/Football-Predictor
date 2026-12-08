@@ -1,35 +1,200 @@
-{
-  "generated_utc": "2025-08-15T22:46:47.860292Z",
-  "fixtures": [
-    {
-      "match_id": "2025-08-16_1230_AV-NEW",
-      "kickoff_utc": "2025-08-16T11:30:00Z",
-      "home": "Aston Villa",
-      "away": "Newcastle United"
-    },
-    {
-      "match_id": "2025-08-16_1500_BHA-FUL",
-      "kickoff_utc": "2025-08-16T14:00:00Z",
-      "home": "Brighton",
-      "away": "Fulham"
-    },
-    {
-      "match_id": "2025-08-16_1500_SUN-WHU",
-      "kickoff_utc": "2025-08-16T14:00:00Z",
-      "home": "Sunderland",
-      "away": "West Ham United"
-    },
-    {
-      "match_id": "2025-08-16_1500_TOT-BUR",
-      "kickoff_utc": "2025-08-16T14:00:00Z",
-      "home": "Tottenham Hotspur",
-      "away": "Burnley"
-    },
-    {
-      "match_id": "2025-08-16_1730_WOL-MCI",
-      "kickoff_utc": "2025-08-16T16:30:00Z",
-      "home": "Wolves",
-      "away": "Manchester City"
-    }
-  ]
-}
+[
+  {
+    "match_id": 560686,
+    "utc_date": "2026-12-12T15:00:00Z",
+    "home": "Ipswich Town FC",
+    "away": "Newcastle United FC"
+  },
+  {
+    "match_id": 560690,
+    "utc_date": "2026-12-12T15:00:00Z",
+    "home": "Liverpool FC",
+    "away": "Leeds United FC"
+  },
+  {
+    "match_id": 560691,
+    "utc_date": "2026-12-12T15:00:00Z",
+    "home": "Fulham FC",
+    "away": "Brentford FC"
+  },
+  {
+    "match_id": 560689,
+    "utc_date": "2026-12-12T17:30:00Z",
+    "home": "Manchester City FC",
+    "away": "Chelsea FC"
+  },
+  {
+    "match_id": 560682,
+    "utc_date": "2026-12-13T14:00:00Z",
+    "home": "Sunderland AFC",
+    "away": "Nottingham Forest FC"
+  },
+  {
+    "match_id": 560685,
+    "utc_date": "2026-12-13T14:00:00Z",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Everton FC"
+  },
+  {
+    "match_id": 560688,
+    "utc_date": "2026-12-13T14:00:00Z",
+    "home": "Arsenal FC",
+    "away": "AFC Bournemouth"
+  },
+  {
+    "match_id": 560687,
+    "utc_date": "2026-12-13T16:30:00Z",
+    "home": "Coventry City FC",
+    "away": "Aston Villa FC"
+  },
+  {
+    "match_id": 560683,
+    "utc_date": "2026-12-13T19:00:00Z",
+    "home": "Crystal Palace FC",
+    "away": "Manchester United FC"
+  },
+  {
+    "match_id": 560684,
+    "utc_date": "2026-12-14T20:00:00Z",
+    "home": "Hull City AFC",
+    "away": "Tottenham Hotspur FC"
+  },
+  {
+    "match_id": 560695,
+    "utc_date": "2026-12-19T12:30:00Z",
+    "home": "Brentford FC",
+    "away": "Newcastle United FC"
+  },
+  {
+    "match_id": 560692,
+    "utc_date": "2026-12-19T15:00:00Z",
+    "home": "Leeds United FC",
+    "away": "Fulham FC"
+  },
+  {
+    "match_id": 560696,
+    "utc_date": "2026-12-19T15:00:00Z",
+    "home": "Manchester City FC",
+    "away": "Hull City AFC"
+  },
+  {
+    "match_id": 560698,
+    "utc_date": "2026-12-19T15:00:00Z",
+    "home": "AFC Bournemouth",
+    "away": "Coventry City FC"
+  },
+  {
+    "match_id": 560700,
+    "utc_date": "2026-12-19T17:30:00Z",
+    "home": "Liverpool FC",
+    "away": "Tottenham Hotspur FC"
+  },
+  {
+    "match_id": 560693,
+    "utc_date": "2026-12-20T14:00:00Z",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Ipswich Town FC"
+  },
+  {
+    "match_id": 560694,
+    "utc_date": "2026-12-20T14:00:00Z",
+    "home": "Nottingham Forest FC",
+    "away": "Everton FC"
+  },
+  {
+    "match_id": 560697,
+    "utc_date": "2026-12-20T14:00:00Z",
+    "home": "Sunderland AFC",
+    "away": "Crystal Palace FC"
+  },
+  {
+    "match_id": 560699,
+    "utc_date": "2026-12-20T16:30:00Z",
+    "home": "Arsenal FC",
+    "away": "Manchester United FC"
+  },
+  {
+    "match_id": 560701,
+    "utc_date": "2026-12-21T20:00:00Z",
+    "home": "Chelsea FC",
+    "away": "Aston Villa FC"
+  },
+  {
+    "match_id": 560702,
+    "utc_date": "2026-12-26T12:30:00Z",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC"
+  },
+  {
+    "match_id": 560705,
+    "utc_date": "2026-12-26T15:00:00Z",
+    "home": "Everton FC",
+    "away": "Sunderland AFC"
+  },
+  {
+    "match_id": 560708,
+    "utc_date": "2026-12-26T15:00:00Z",
+    "home": "Fulham FC",
+    "away": "Brighton & Hove Albion FC"
+  },
+  {
+    "match_id": 560709,
+    "utc_date": "2026-12-26T15:00:00Z",
+    "home": "Tottenham Hotspur FC",
+    "away": "AFC Bournemouth"
+  },
+  {
+    "match_id": 560711,
+    "utc_date": "2026-12-26T15:00:00Z",
+    "home": "Ipswich Town FC",
+    "away": "Brentford FC"
+  },
+  {
+    "match_id": 560710,
+    "utc_date": "2026-12-26T17:30:00Z",
+    "home": "Hull City AFC",
+    "away": "Liverpool FC"
+  },
+  {
+    "match_id": 560707,
+    "utc_date": "2026-12-26T20:00:00Z",
+    "home": "Newcastle United FC",
+    "away": "Manchester City FC"
+  },
+  {
+    "match_id": 560706,
+    "utc_date": "2026-12-27T14:00:00Z",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC"
+  },
+  {
+    "match_id": 560703,
+    "utc_date": "2026-12-27T16:30:00Z",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC"
+  },
+  {
+    "match_id": 560704,
+    "utc_date": "2026-12-27T19:00:00Z",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC"
+  },
+  {
+    "match_id": 560716,
+    "utc_date": "2026-12-29T19:30:00Z",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC"
+  },
+  {
+    "match_id": 560719,
+    "utc_date": "2026-12-29T19:30:00Z",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC"
+  },
+  {
+    "match_id": 560720,
+    "utc_date": "2026-12-29T20:15:00Z",
+    "home": "Everton FC",
+    "away": "Manchester City FC"
+  }
+]
